@@ -1,0 +1,10 @@
+data_pedido,produto,categoria,quantidade,preco_unitario
+2023-01-05,Mouse,Perifericos,2,80
+2023-01-06,Teclado,Perifericos,1,150
+2023-01-10,Notebook,Informatica,1,3500
+2023-02-02,Monitor,Informatica,1,1200
+2023-02-15,Mouse,Perifericos,3,80
+2023-03-01,Fone de Ouvido,Audio,2,200
+2023-03-10,Notebook,Informatica,1,3600
+2023-03-20,Teclado,Perifericos,2,150
+
